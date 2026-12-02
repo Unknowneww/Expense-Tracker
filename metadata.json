@@ -1,0 +1,6 @@
+{
+  "name": "SpendLedger",
+  "description": "A clean, responsive expense tracker for logging, categorizing, filtering, and managing daily spending with persistent local storage.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
